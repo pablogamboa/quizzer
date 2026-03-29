@@ -35,7 +35,7 @@
         "svelte": "^5.38.2"
     },
     "devDependencies": {
-        "@cloudflare/vitest-pool-workers": "^0.8.66",
+        "@cloudflare/vitest-pool-workers": "^0.8.71",
         "@playwright/test": "^1.55.0",
         "@types/node": "^24.3.0",
         "concurrently": "^9.2.0",
